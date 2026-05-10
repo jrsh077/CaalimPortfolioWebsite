@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caalim Portfolio</title>
+
+    <link rel="stylesheet" href="caalim.css" />
+    <script src="caalim.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="bg"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo" onclick="goHome()">
+            <img src="BSIT.jpg" alt="Logo">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#interest">Interest</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="nav-btn" onclick="goContact()">Hire Me</button>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-left">
+
+            <p class="hero-tag">Portfolio</p>
+
+            <h1>
+                Mark Jorosh <br>
+                Caalim
+            </h1>
+
+            <p class="hero-text">
+                Currently studying HTML, CSS, and JavaScript while improving my front-end development skills.
+            </p>
+
+            <div class="hero-actions">
+                <button class="hero-btn" onclick="goSkills()">Explore</button>
+
+                <div class="mini-card">
+                    <img src="alu.jpg" alt="CPU">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="device-card">
+                <img src="me.jpg" alt="Device">
+                <div class="device-glow"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <div class="about-card">
+
+            <div class="about-img">
+                <img src="me1.jpg" alt="About Image">
+            </div>
+
+            <div class="about-content">
+
+                <h2>About Me</h2>
+
+                <p>
+                    I am currently learning HTML, CSS, and JavaScript, focusing on improving my front-end development
+                    skills. I enjoy turning simple ideas into clean and functional websites.
+                </p>
+
+                <p>
+                    I like exploring modern UI designs and trying out different styles such as glassmorphism and minimal
+                    interfaces. I am also working on improving how I structure and organize my code for better
+                    readability.
+                </p>
+
+                <p>
+                    My goal is to grow into a full-stack developer and build projects that are both useful and visually
+                    appealing. I am constantly learning through practice and small personal projects.
+                </p>
+
+                <button class="about-btn"onclick="goInterest()">Learn More</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- INTEREST SECTION -->
+    <section class="interest" id="interest">
+
+        <h2 class="section-title">My Interests</h2>
+
+        <p class="section-subtitle">
+            Things I enjoy learning and doing in my journey as a developer.
+        </p>
+
+        <div class="interest-grid">
+
+            <!-- Interest 1 -->
+            <div class="interest-card">
+                <img src="HTML.png" alt="Interest 1">
+
+                <div class="interest-info">
+                    <h3>Web Development</h3>
+                    <p>Building modern and responsive websites using HTML, CSS, and JavaScript.</p>
+
+                    <button
+                        onclick="openModal('3stuffs.png','Web Development','Building modern and responsive websites using HTML, CSS, and JavaScript.')">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interest 2 -->
+            <div class="interest-card">
+                <img src="ui.png" alt="Interest 2">
+
+                <div class="interest-info">
+                    <h3>UI/UX Design</h3>
+                    <p>Designing clean and user-friendly interfaces for better user experience.</p>
+
+                    <button
+                        onclick="openModal('UIUX.jpg','UI/UX Design','Designing clean and user-friendly interfaces for better user experience.')">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interest 3 -->
+            <div class="interest-card">
+                <img src="gaming.jpg" alt="Interest 3">
+
+                <div class="interest-info">
+                    <h3>Gaming</h3>
+                    <p>Playing games and studying game mechanics and design inspiration.</p>
+
+                    <button
+                        onclick="openModal('2games.png','Gaming','Playing games and studying game mechanics and design inspiration.')">
+                        View
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MODAL -->
+    <div id="projectModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+
+            <img id="modalImg" src="" alt="Preview">
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDesc"></p>
+
+        </div>
+
+    </div>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="section-subtitle">
+            Technologies and tools I use for front-end development.
+        </p>
+
+        <div class="skills-grid">
+
+            <!-- SKILL 1 -->
+            <div class="skill-card">
+
+                <div class="skill-icon html-icon">
+                    <img src="orange.png" alt="HTML">
+                </div>
+
+
+                <h3>HTML</h3>
+
+                <p>
+                    • Creating webpage structure<br>
+                    • Adding text, images, and links<br>
+                    • Making headings and paragraphs<br>
+                    • Building forms (inputs, buttons)<br>
+                    • Organizing content with tags<br>
+                </p>
+
+            </div>
+
+            <!-- SKILL 2 -->
+            <div class="skill-card">
+
+                <div class="skill-icon css-icon">
+                    <img src="Blue.png" alt="CSS">
+                </div>
+
+                <h3>CSS</h3>
+
+                <p>
+                    • Styling text (colors, fonts, sizes)<br>
+                    • Designing layouts (spacing, alignment)<br>
+                    • Adding backgrounds and borders<br>
+                    • Making websites responsive<br>
+                    • Improving overall visual appearance<br>
+                </p>
+
+            </div>
+
+            <!-- SKILL 3 -->
+            <div class="skill-card">
+
+                <div class="skill-icon js-icon">
+                    <img src="JSs.png" alt="JavaScript">
+                </div>
+
+                <h3>JavaScript</h3>
+
+                <p>
+                    • Variables (storing data like numbers and text)<br>
+                    • Basic functions (reusable code blocks)<br>
+                    • Simple events (click, hover, input)<br>
+                    • Changing text or images on a page<br>
+                    • Showing alerts or messages<br>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">CONTACT FORM</h2>
+
+        <div class="contact-container">
+
+            <form class="contact-form" id="contactForm">
+
+                <div class="input-group">
+                    <label>Name</label>
+                    <input type="text" required placeholder="Your name">
+                </div>
+
+                <div class="input-group error">
+                    <label>Your Email</label>
+                    <input type="email" required placeholder="you@example.com">
+                </div>
+
+                <div class="input-group">
+                    <label>Country</label>
+                    <input type="text" placeholder="Your country">
+                </div>
+
+                <div class="input-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="Write your message..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit">Send</button>
+                </div>
+
+            </form>
+
+            <p class="success-msg" id="successMsg">Message sent successfully!</p>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- LEFT SIDE -->
+            <div class="footer-left">
+
+
+                <p>Opol, Cagayan De Oro. Mis. Or. Philippines</p> 
+                <p>MarkJoroshCaalim@Gmail.com</p> 
+
+                <p class="copy"> 
+                    © 2026 All rights reserved.
+                </p>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="footer-icons">
+                <img src="instagram.png" alt="Instagram">
+                <img src="facebook.png" alt="Facebook">
+                <img src="tik-tok.png" alt="TikTok">
+                <img src="twitter.png" alt="X">
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
